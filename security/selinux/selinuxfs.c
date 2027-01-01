@@ -1524,7 +1524,7 @@ static ssize_t sel_read_sidtab_hash_stats(struct file *filp, char __user *buf,
 	return length;
 }
 
-static const struct file_operations sel_sidtab_hash_stats_ops = {
+const struct file_operations sel_sidtab_hash_stats_ops = {
 	.read		= sel_read_sidtab_hash_stats,
 	.llseek		= generic_file_llseek,
 };
