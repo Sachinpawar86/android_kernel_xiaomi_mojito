@@ -70,10 +70,10 @@ include $(KSU_SRC)/tools/ddk_compatible.mk
 endif
 
 ifeq ($(LOCAL_GIT_EXISTS),0)
-KSU_LOCAL_VERSION := 4648
-KSU_VERSION := 35348
+KSU_LOCAL_VERSION := 4665
+KSU_VERSION := 35365
 KSU_TAG_NAME    := v1.0.0
-KSU_COMMIT_SHA  := fa2d5e6d
+KSU_COMMIT_SHA  := e2a78aaa
 KSU_BRANCH_NAME := main
 $(info -- Using in-tree vendored $(REPO_NAME): $(KSU_TAG_NAME)-$(KSU_COMMIT_SHA))
 else
